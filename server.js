@@ -92,15 +92,13 @@ MongoClient.connect(db, (err, db) => {
         /*
         // Fix for A3 - XSS
         // TODO: Add "maxAge"
-        cookie: {
-            httpOnly: true
+            httpOnly: true,
+            domain: 'example.com',
             // Remember to start an HTTPS server to get this working
             // secure: true
-        }
         */
 
     }));
-
     /*
     // Fix for A8 - CSRF
     // Enable Express csrf protection
